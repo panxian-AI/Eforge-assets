@@ -1,0 +1,1 @@
+import{t as e}from"./react-vendor-CCIEwYL0.js";import{ft as t,pt as n}from"./saveTransfer-BYE643Nt.js";import{t as r}from"./ExactValue-C1O-Bt9M.js";var i=e();function a({valueKw:e,className:a=``,interactive:o=!0}){let s=t(e),c=n(e);return(0,i.jsx)(r,{className:`power-value${a?` ${a}`:``}`,compact:s,label:c,interactive:o})}export{a as t};

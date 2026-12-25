@@ -1,0 +1,1 @@
+function e(){return typeof window>`u`?!1:!!window.dspDesktop}export{e as t};
